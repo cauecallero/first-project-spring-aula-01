@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html xmlns:th="http://www.thymeleaf.org&quot">
+    <head>
+        <title>Meu perfil</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="/portal">pagina inicial</a>
+                <a href="/servicos">serviços</a>
+                <a href="/contato">contato</a>
+                 <a href="/portal">pagina inicial</a>
+                <a href="/servicos">serviços</a>
+                <a href="/contato">contato</a> 
+            </nav>
+        </header>
+        <div>
+            <h2 th:text"=${nome}">Nome do usuario: <span th:text="${nome}"></span></h2>
+            <h3 th:text"=${curso}">Nome do curso</h3>
+            <h3 th:text"=${linguagemFavorita}">Linguagem favorita</h3>
+    </body>
+</html>
